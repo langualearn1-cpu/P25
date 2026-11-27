@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 3: Sports and Activities - Challenge Time! (صفحة 25)</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم العصري المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية وإنجليزية واضحة ومناسبة للأطفال -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #ecfeff;
+            background-image:
+                radial-gradient(at 8% 10%, rgba(20, 184, 166, 0.30) 0px, transparent 48%),
+                radial-gradient(at 92% 12%, rgba(56, 189, 248, 0.28) 0px, transparent 50%),
+                radial-gradient(at 88% 85%, rgba(251, 191, 36, 0.28) 0px, transparent 48%),
+                radial-gradient(at 12% 88%, rgba(244, 114, 182, 0.22) 0px, transparent 48%),
+                url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Ccircle cx='36' cy='36' r='2' fill='%230d9488' fill-opacity='0.08'/%3E%3Ccircle cx='10' cy='10' r='1.5' fill='%230284c7' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .en-text {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* حركات لطيفة وحيوية للأطفال */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            50% { transform: scale(1.24); opacity: 0.2; }
+            100% { transform: scale(0.85); opacity: 0.9; }
+        }
+        .speaking-ring {
+            animation: pulse-ring 1.4s infinite ease-in-out;
+        }
+
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: float-gentle 3.8s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float-gentle 4.4s ease-in-out 1.1s infinite;
+        }
+
+        @keyframes bubble-rise {
+            0% { transform: translateY(18px) scale(0.85); opacity: 0; }
+            30% { opacity: 0.5; }
+            100% { transform: translateY(-48px) scale(1.1); opacity: 0; }
+        }
+        .bubble-dot {
+            animation: bubble-rise 4.5s infinite ease-in;
+        }
+
+        @keyframes pop-celebrate {
+            0% { transform: scale(0.92); }
+            45% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+        .pop-success {
+            animation: pop-celebrate 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-7px); }
+            40% { transform: translateX(7px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
+        }
+        .shake {
+            animation: shake 0.45s ease-in-out;
+        }
+
+        /* أزرار لمسية ثلاثية الأبعاد مناسبة للأطفال والشاشات الذكية */
+        .tactile-btn {
+            transition: transform 0.16s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.16s ease, filter 0.16s ease;
+            cursor: pointer;
+        }
+        .tactile-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.03);
+        }
+        .tactile-btn:active {
+            transform: translateY(2px) scale(0.97);
+        }
+
+        .clickable-phrase {
+            cursor: pointer;
+            transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .clickable-phrase:hover {
+            transform: translateY(-2px);
+        }
+
+        /* تظليل البطاقة أو السطر النشط أثناء قراءة المعلمة */
+        .active-reading-box {
+            background-color: #fefce8 !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.35), 0 18px 28px -6px rgba(245, 158, 11, 0.28) !important;
+            transform: scale(1.02) translateY(-2px) !important;
+            transition: all 0.25s ease;
+            position: relative;
+            z-index: 25;
+        }
+        .active-reading-text {
+            background: linear-gradient(120deg, #fde047 0%, #fef08a 100%);
+            padding: 2px 10px;
+            border-radius: 10px;
+            color: #78350f !important;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            transition: all 0.25s ease;
+        }
+
+        .selected-match-card {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.32), 0 10px 18px -4px rgba(245, 158, 11, 0.25) !important;
+            transform: scale(1.025);
+        }
+
+        /* بطاقة زجاجية فاخرة */
+        .storybook-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(13, 148, 136, 0.09);
+        }
+
+        /* خطوط التوصيل SVG المتحركة */
+        .match-svg-line {
+            stroke-dasharray: 620;
+            stroke-dashoffset: 620;
+            animation: draw-line 0.65s ease-out forwards;
+        }
+        @keyframes draw-line {
+            to { stroke-dashoffset: 0; }
+        }
+
+        /* إخفاء شريط التمرير مع إبقاء الشريط العلوي في سطر واحد */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* قصاصات الاحتفال */
+        .confetti-piece {
+            position: fixed;
+            top: -12px;
+            width: 10px;
+            height: 16px;
+            border-radius: 3px;
+            z-index: 120;
+            pointer-events: none;
+            animation: confetti-fall 2.6s linear forwards;
+        }
+        @keyframes confetti-fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            85% { opacity: 1; }
+            100% { transform: translateY(105vh) rotate(560deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 pb-24">
+
+    <!-- ========================================== -->
+    <!-- الشريط العلوي الثابت: العنوان + نجوم الإنجاز + المعلمة الصوتية (في سطر واحد) -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-50 bg-white/88 backdrop-blur-xl shadow-md border-b border-teal-100/90">
+        <div class="max-w-7xl mx-auto px-2.5 sm:px-4 py-2 flex flex-nowrap items-center justify-between gap-2 overflow-x-auto no-scrollbar">
+            <!-- عنوان الدرس وعداد النجوم -->
+            <div class="flex flex-nowrap items-center gap-1.5 sm:gap-2 shrink-0">
+                <button type="button" onclick="speakText('Unit 3. Sports and Activities. Challenge Time! I would like to, but.')" class="tactile-btn bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 text-white px-3 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm md:text-base shadow-[0_3px_0_#0f766e] flex items-center gap-1.5 whitespace-nowrap shrink-0" title="اضغط لسماع العنوان">
+                    <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/20 flex items-center justify-center text-[11px] shrink-0">
+                        <i class="fa-solid fa-trophy text-amber-200"></i>
+                    </span>
+                    <span class="en-text tracking-wide">Unit 3: Challenge Time!</span>
+                    <i class="fa-solid fa-ear-listen text-teal-100 text-xs sm:text-sm"></i>
+                </button>
+
+                <!-- عداد نجوم الإنجاز الحي (8 توصيلات + 1 خاتمة التصوير + هدفان GOAL 23 & 24 = 11 نجمة) -->
+                <div id="star-progress-pill" class="flex items-center gap-1.5 bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300/90 px-2.5 py-1 rounded-full shadow-sm whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-star text-amber-400 text-sm sm:text-base drop-shadow-sm"></i>
+                    <span class="text-[11px] sm:text-xs font-extrabold text-amber-900">النجوم:</span>
+                    <span id="stars-score-text" class="en-text text-xs sm:text-sm font-black text-amber-700">0 / 11</span>
+                    <div class="hidden xl:block w-14 h-2 bg-amber-200/80 rounded-full overflow-hidden">
+                        <div id="stars-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-500" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مؤشر المعلمة الصوتية (نفس نظام الصوت التعليمي الهادئ 100%) -->
+            <div id="teacher-status-box" class="flex flex-nowrap items-center gap-1.5 bg-gradient-to-r from-teal-50 to-cyan-50 border border-teal-200/90 px-2 sm:px-2.5 py-1 rounded-full shadow-inner shrink-0">
+                <div class="relative flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-white shrink-0 shadow-sm">
+                    <span id="teacher-pulse" class="hidden absolute inset-0 rounded-full bg-teal-400 speaking-ring"></span>
+                    <i class="fa-solid fa-chalkboard-user relative z-10 text-xs sm:text-sm"></i>
+                </div>
+                <div class="flex flex-nowrap items-center gap-1.5 text-[11px] text-teal-800 font-bold">
+                    <span class="hidden lg:inline whitespace-nowrap">الصوت:</span>
+                    <select id="teacher-voice-select" onchange="changeTeacherVoice(this.value)" class="bg-white border border-teal-300 rounded-xl px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 focus:outline-none focus:ring-2 focus:ring-teal-400 cursor-pointer max-w-[135px] sm:max-w-[185px] md:max-w-none truncate">
+                        <option value="calm-female" selected>معلمة هادئة (صوت تعليمي 0.76x)</option>
+                        <option value="calm-male">معلم هادئ (صوت تعليمي 0.76x)</option>
+                    </select>
+                    <button type="button" onclick="toggleSpeechSpeed()" id="speed-toggle-btn" class="bg-white hover:bg-teal-100 border border-teal-300 rounded-xl px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 transition cursor-pointer flex items-center gap-1 whitespace-nowrap shrink-0" title="تبديل سرعة النطق للتدريب">
+                        <i class="fa-solid fa-gauge-high text-teal-600"></i>
+                        <span id="speed-label">هادئ (0.76x)</span>
+                    </button>
+                </div>
+                <button type="button" onclick="stopAudio()" id="stop-audio-btn" class="hidden bg-rose-500 hover:bg-rose-600 text-white px-2.5 py-1 rounded-full text-[11px] font-bold transition shadow-sm cursor-pointer whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-stop"></i> إيقاف
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- مؤشر القراءة الحي -->
+    <div id="liveReadingToast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 backdrop-blur-md text-white px-5 py-2.5 rounded-2xl shadow-2xl border border-teal-400/40 flex items-center gap-3 transition-all duration-300 opacity-0 pointer-events-none translate-y-8 max-w-[94vw]">
+        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></div>
+        <div class="truncate" dir="ltr">
+            <span id="toastRateLabel" class="text-[11px] text-teal-300 block font-sans">Calm Educational Voice (0.76x):</span>
+            <span id="toastWord" class="en-text font-black text-amber-300 text-base sm:text-lg tracking-wide">...</span>
+        </div>
+    </div>
+
+    <!-- صندوق الإشعارات اللطيف للأطفال -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden bg-gradient-to-r from-slate-900 to-teal-950 text-white px-6 py-3 rounded-2xl shadow-2xl border border-amber-400/40 font-bold text-sm flex items-center gap-2.5 transition-all max-w-[92vw]">
+        <i class="fa-solid fa-sparkles text-amber-400 text-base"></i>
+        <span id="toast-text">أحسنت!</span>
+    </div>
+
+    <!-- المحتوى الرئيسي للدرس -->
+    <main class="max-w-7xl mx-auto px-3.5 sm:px-5 pt-6 space-y-9">
+
+        <!-- ========================================== -->
+        <!-- بطاقة الترحيب البصرية (Hero Banner) لصفحة 25 -->
+        <!-- ========================================== -->
+        <section class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-600 via-cyan-600 to-sky-700 text-white shadow-xl border-2 border-white/60 p-5 sm:p-7">
+            <!-- فقاعات لطيفة في الخلفية -->
+            <span class="bubble-dot absolute bottom-2 left-12 w-4 h-4 rounded-full bg-white/25"></span>
+            <span class="bubble-dot absolute bottom-4 left-36 w-2.5 h-2.5 rounded-full bg-white/30" style="animation-delay: 1.2s;"></span>
+            <span class="bubble-dot absolute bottom-1 right-24 w-5 h-5 rounded-full bg-white/20" style="animation-delay: 2.1s;"></span>
+            <span class="bubble-dot absolute bottom-5 right-52 w-3 h-3 rounded-full bg-amber-200/35" style="animation-delay: 0.6s;"></span>
+
+            <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-5">
+                <div class="space-y-2.5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md border border-white/30 px-3.5 py-1 rounded-full text-xs sm:text-sm font-extrabold">
+                        <i class="fa-solid fa-bolt text-amber-300"></i>
+                        <span>الوحدة الثالثة • ختام الوحدة والتحدي • الصفحة 25</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight drop-shadow-sm flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                        <span class="en-text tracking-wide cursor-pointer" onclick="speakText('Challenge Time!')">Challenge Time!</span>
+                        <span class="en-text inline-block bg-amber-300 text-teal-950 px-4 py-0.5 rounded-2xl text-lg sm:text-2xl shadow-md cursor-pointer border-2 border-white/80 -rotate-1 hover:rotate-0 transition-transform" onclick="speakText(`I'd like to, but!`)">I'd like to ... but</span>
+                    </h1>
+                </div>
+
+                <!-- بطاقتان سريعتان متوسّطتان لتشغيل الأنشودة أو التوصيل -->
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" onclick="playFullChant()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-teal-950 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_#b45309] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-music text-rose-600"></i>
+                            <span>Play Full Chant</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-amber-950 leading-none">استمع للأنشودة كاملة (CD1 36)</span>
+                    </button>
+                    <button type="button" onclick="scrollToMatchBoard()" class="tactile-btn bg-white/95 hover:bg-white text-teal-700 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_rgba(15,23,42,0.18)] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-bezier-curve text-teal-600"></i>
+                            <span>Match the Parts</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-slate-500 leading-none">وصّل جمل الأنشودة (8)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الأول (تمرين 4): Listen and match the parts. Then chant. (CD1 36) -->
+        <!-- ========================================== -->
+        <section id="match-section" class="storybook-card rounded-[2rem] border-2 border-teal-200/90 overflow-hidden">
+            <!-- رأس التمرين الرابع -->
+            <div dir="ltr" class="bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('4. Listen and match the parts. Then chant. I would like to, but.')">
+                    <span class="bg-white text-teal-700 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">4</span>
+                    <div>
+                        <h2 class="en-text text-lg sm:text-2xl font-extrabold tracking-wide leading-snug">Listen and match the parts. Then chant.</h2>
+                        <span class="text-xs text-teal-100 font-bold flex items-center gap-1.5 mt-0.5">
+                            <span class="bg-white/20 px-2 py-0.5 rounded-md en-text">CD1 36</span>
+                            <span dir="rtl">• استمع ووصّل جزئي كل جملة في أنشودة (<span class="en-text">I'd like to ... but</span>) ثم أنشدها!</span>
+                        </span>
+                    </div>
+                </div>
+                <button type="button" dir="rtl" onclick="playFullChant()" class="tactile-btn ml-auto bg-amber-300 hover:bg-amber-200 text-teal-950 px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-2 shadow-[0_3px_0_#0f766e]">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>استمع للأنشودة كاملة</span>
+                </button>
+            </div>
+
+            <!-- شريط أدوات التوصيل -->
+            <div class="bg-teal-50/85 border-b border-teal-100 px-5 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-bold text-teal-950">
+                <div class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </span>
+                    <span>اضغط على بداية الجملة (يساراً) ثم على التكملة المناسبة لها (يميناً) لرسم خط التوصيل الملوّن:</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="bg-white border-2 border-teal-200 px-3 py-1 rounded-xl text-xs font-extrabold">
+                        التوصيل: <span id="chant-match-count" class="en-text text-teal-600 font-black">0 / 8</span>
+                    </span>
+                    <button type="button" onclick="solveAllMatches()" class="tactile-btn bg-emerald-600 hover:bg-emerald-500 text-white px-3.5 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1.5 shadow-[0_3px_0_#047857]">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>وصّل الكل</span>
+                    </button>
+                    <button type="button" onclick="resetAllMatches()" class="tactile-btn bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 px-3.5 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1 shadow-[0_2px_0_#cbd5e1]">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- عنوان الأنشودة داخل الإطار المنقّط المميز لصفحة 25 -->
+            <div class="p-4 sm:p-6 bg-gradient-to-b from-teal-50/35 to-white space-y-6">
+                <div class="rounded-[1.8rem] border-2 border-dashed border-teal-400/90 bg-white/90 p-4 sm:p-6 shadow-inner space-y-7">
+
+                    <!-- شارة عنوان الأنشودة -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-teal-100 pb-3" dir="ltr">
+                        <button type="button" onclick="speakText(`I'd like to, but.`)" class="tactile-btn inline-flex items-center gap-2.5 bg-gradient-to-r from-amber-300 to-yellow-300 text-teal-950 px-5 py-1.5 rounded-2xl border-2 border-amber-400 shadow-sm">
+                            <i class="fa-solid fa-music text-teal-800"></i>
+                            <span class="en-text text-xl sm:text-2xl font-black tracking-wide">I'd like to ... but</span>
+                        </button>
+                        <span dir="rtl" class="text-xs sm:text-sm font-bold text-teal-800 bg-teal-50 border border-teal-200 px-3.5 py-1 rounded-full">
+                            أودّ أن ... ولكن!
+                        </span>
+                    </div>
+
+                    <!-- لوحة التوصيل الثنائية (8 جمل يساراً × 8 تكملات يميناً) + طبقة خطوط SVG المنحنية -->
+                    <div id="chant-match-board" dir="ltr" class="relative">
+                        <svg id="chant-lines-svg" class="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible"></svg>
+
+                        <div class="relative z-20 grid grid-cols-2 gap-6 sm:gap-14 md:gap-24 lg:gap-32 items-stretch">
+                            <!-- العمود الأيسر: بدايات الجمل الثماني (I'd like to ...) -->
+                            <div id="left-col" class="space-y-3"></div>
+                            <!-- العمود الأيمن: تكملات الجمل الثماني (but ...) بنفس ترتيب كتاب الطالب -->
+                            <div id="right-col" class="space-y-3"></div>
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- صف الصور الأربع التوضيحية المطابقة لكتاب الطالب (مضرب، حصان، صقر، صخرة) -->
+                    <!-- ========================================== -->
+                    <div class="pt-2 space-y-3">
+                        <div class="flex items-center justify-center gap-2 text-xs sm:text-sm font-extrabold text-teal-900">
+                            <i class="fa-solid fa-images text-teal-600"></i>
+                            <span>صور الأنشودة التوضيحية (اضغط على أي صورة للاستماع لكلمتها):</span>
+                        </div>
+
+                        <div dir="ltr" class="grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-4">
+
+                            <!-- صورة 1: Tennis Racket & Ball (مضرب التنس الأزرق وكرة التنس الصفراء مطابق تماماً للصورة المرفقة) -->
+                            <div id="pic-racket" onclick="speakVocabWord('racket', 'Racket.', 'pic-racket', '/ˈrækɪt/')" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-sky-50/55 rounded-3xl border-2 border-teal-200 hover:border-amber-400 p-3 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                                <div class="w-full aspect-[4/3] rounded-2xl bg-gradient-to-br from-sky-50/75 via-white to-lime-50/60 border border-teal-100 flex items-center justify-center overflow-hidden p-1.5">
+                                    <svg viewBox="0 0 220 205" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float group-hover:scale-105 transition-transform drop-shadow-sm">
+                                        <defs>
+                                            <linearGradient id="p25NewRacketBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#2563eb"/>
+                                                <stop offset="55%" stop-color="#1d4ed8"/>
+                                                <stop offset="100%" stop-color="#1e40af"/>
+                                            </linearGradient>
+                                            <radialGradient id="p25NewBallYellow" cx="38%" cy="32%" r="70%">
+                                                <stop offset="0%" stop-color="#f7ff3b"/>
+                                                <stop offset="68%" stop-color="#e5f200"/>
+                                                <stop offset="100%" stop-color="#c4d600"/>
+                                            </radialGradient>
+                                            <clipPath id="p25NewRacketInner">
+                                                <ellipse cx="0" cy="-38" rx="34" ry="46"/>
+                                            </clipPath>
+                                        </defs>
+
+                                        <!-- مضرب التنس الأزرق المائل بمقبضه الأسود المضلّع وخيوطه المتقاطعة -->
+                                        <g transform="translate(104, 102) rotate(39)">
+                                            <!-- خلفية خيوط الشبكة البيضاء -->
+                                            <ellipse cx="0" cy="-38" rx="34" ry="46" fill="#ffffff"/>
+                                            <!-- خيوط الشبكة السوداء المتقاطعة بدقة -->
+                                            <g clip-path="url(#p25NewRacketInner)" stroke="#111827" stroke-width="1.45">
+                                                <line x1="-27" y1="-88" x2="-27" y2="12"/><line x1="-18" y1="-88" x2="-18" y2="12"/>
+                                                <line x1="-9" y1="-88" x2="-9" y2="12"/><line x1="0" y1="-88" x2="0" y2="12"/>
+                                                <line x1="9" y1="-88" x2="9" y2="12"/><line x1="18" y1="-88" x2="18" y2="12"/>
+                                                <line x1="27" y1="-88" x2="27" y2="12"/>
+                                                <line x1="-38" y1="-74" x2="38" y2="-74"/><line x1="-38" y1="-64" x2="38" y2="-64"/>
+                                                <line x1="-38" y1="-54" x2="38" y2="-54"/><line x1="-38" y1="-44" x2="38" y2="-44"/>
+                                                <line x1="-38" y1="-34" x2="38" y2="-34"/><line x1="-38" y1="-24" x2="38" y2="-24"/>
+                                                <line x1="-38" y1="-14" x2="38" y2="-14"/><line x1="-38" y1="-4" x2="38" y2="-4"/>
+                                            </g>
+
+                                            <!-- عنق المضرب الأزرق المثلثي المفتوح -->
+                                            <path d="M-26,-6 C-18,14 -12,30 -9,42 L9,42 C12,30 18,14 26,-6 L17,-10 C12,6 6,16 0,24 C-6,16 -12,6 -17,-10 Z" fill="url(#p25NewRacketBlue)" stroke="#0f172a" stroke-width="3.2" stroke-linejoin="round"/>
+                                            <!-- المثلث الداخلي الفارغ في عنق المضرب -->
+                                            <path d="M-12,2 L12,2 L0,25 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+
+                                            <!-- الإطار البيضاوي الأزرق السميك مع الشريطين الأبيضين الجانبيين -->
+                                            <ellipse cx="0" cy="-38" rx="38.5" ry="50.5" fill="none" stroke="#0f172a" stroke-width="14.5"/>
+                                            <ellipse cx="0" cy="-38" rx="38.5" ry="50.5" fill="none" stroke="url(#p25NewRacketBlue)" stroke-width="9"/>
+                                            <!-- اللمستان البيضاوان الجانبيتان على الإطار مثل الصورة تماماً -->
+                                            <path d="M-38,-44 C-39,-32 -36,-20 -31,-10" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+                                            <path d="M38,-44 C39,-32 36,-20 31,-10" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+                                            <ellipse cx="0" cy="-38" rx="43" ry="55" fill="none" stroke="#0f172a" stroke-width="2.6"/>
+                                            <ellipse cx="0" cy="-38" rx="34" ry="46" fill="none" stroke="#0f172a" stroke-width="2.6"/>
+
+                                            <!-- مقبض المضرب الأسود الملفوف مع القاعدة الزرقاء في نهايته -->
+                                            <rect x="-10" y="40" width="20" height="58" rx="5" fill="#27272a" stroke="#0f172a" stroke-width="3.2"/>
+                                            <g stroke="#0f172a" stroke-width="2.4" stroke-linecap="round">
+                                                <line x1="-9.5" y1="50" x2="9.5" y2="46"/>
+                                                <line x1="-9.5" y1="60" x2="9.5" y2="56"/>
+                                                <line x1="-9.5" y1="70" x2="9.5" y2="66"/>
+                                                <line x1="-9.5" y1="80" x2="9.5" y2="76"/>
+                                                <line x1="-9.5" y1="90" x2="9.5" y2="86"/>
+                                            </g>
+                                            <line x1="-5" y1="45" x2="-5" y2="91" stroke="#52525b" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+                                            <!-- الغطاء الأزرق أسفل المقبض -->
+                                            <rect x="-11.5" y="93" width="23" height="10" rx="4.5" fill="url(#p25NewRacketBlue)" stroke="#0f172a" stroke-width="3.2"/>
+                                        </g>
+
+                                        <!-- كرة التنس الصفراء اللامعة الكبيرة بجانب المضرب -->
+                                        <g transform="translate(150, 144)">
+                                            <circle cx="0" cy="0" r="39" fill="url(#p25NewBallYellow)" stroke="#0f172a" stroke-width="3.4"/>
+                                            <!-- خط كرة التنس الأبيض المقوّس المحاط بإطار أسود أنيق -->
+                                            <path d="M16,-35 C12,-14 -14,-8 -14,14 C-14,30 2,36 18,31 C28,27 34,17 38,6" fill="none" stroke="#0f172a" stroke-width="8.5" stroke-linecap="round"/>
+                                            <path d="M16,-35 C12,-14 -14,-8 -14,14 C-14,30 2,36 18,31 C28,27 34,17 38,6" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round"/>
+                                            <!-- إعادة الإطار الدائري الخارجي للكرة بنظافة -->
+                                            <circle cx="0" cy="0" r="39" fill="none" stroke="#0f172a" stroke-width="3.4"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                                <div class="text-center">
+                                    <span class="sentence-text en-text block text-base font-black text-slate-900">racket</span>
+                                    <span dir="rtl" class="block text-xs font-bold text-teal-700">مضرب تنس</span>
+                                </div>
+                            </div>
+
+                            <!-- صورة 2: Chestnut Horse (الحصان الكستنائي الأصيل الواقف برفع ساقه الأمامية مطابق تماماً للصورة المرفقة) -->
+                            <div id="pic-horse" onclick="speakVocabWord('horse', 'Horse.', 'pic-horse', '/hɔːrs/')" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-amber-50/45 rounded-3xl border-2 border-teal-200 hover:border-amber-400 p-3 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-gradient-to-b from-amber-50/55 via-white to-emerald-50/60 border border-teal-100 flex items-center justify-center p-1.5">
+                                    <svg viewBox="0 0 250 225" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-sm">
+                                        <defs>
+                                            <linearGradient id="p25NewHorseCoat" x1="20%" y1="0%" x2="80%" y2="100%">
+                                                <stop offset="0%" stop-color="#c2571c"/>
+                                                <stop offset="52%" stop-color="#a13d0e"/>
+                                                <stop offset="100%" stop-color="#782807"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewHorseShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#7c2d09"/>
+                                                <stop offset="100%" stop-color="#4e1804"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewMane" x1="15%" y1="0%" x2="85%" y2="100%">
+                                                <stop offset="0%" stop-color="#524a32"/>
+                                                <stop offset="55%" stop-color="#342f1e"/>
+                                                <stop offset="100%" stop-color="#1b180e"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewHoof" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="#64748b"/>
+                                                <stop offset="100%" stop-color="#27272a"/>
+                                            </linearGradient>
+                                        </defs>
+
+                                        <!-- ظل أرضي ناعم أسفل الحوافر -->
+                                        <ellipse cx="132" cy="212" rx="84" ry="8" fill="#1e293b" opacity="0.1"/>
+
+                                        <!-- 1. الذيل الطويل المتموج الداكن خلف الحصان -->
+                                        <g stroke="#1b160d" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M58,64 C38,64 26,80 30,104 C26,112 20,114 16,110 C18,120 26,120 30,118 C18,124 12,136 14,154 C14,162 20,168 28,172 C24,180 24,188 30,192 C30,184 34,176 42,168 C42,174 46,180 54,180 C50,172 52,164 58,158 C62,162 66,166 64,172 C70,166 68,154 58,144 L62,74 Z" fill="url(#p25NewMane)"/>
+                                            <!-- خصلات متموجة داخل الذيل -->
+                                            <path d="M46,72 C34,86 38,108 26,128 C18,142 20,156 32,168 M52,82 C44,102 48,124 38,148" fill="none" stroke="#665d42" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+                                        </g>
+
+                                        <!-- 2. الرجل الخلفية البعيدة (اليسرى) -->
+                                        <g stroke="#291206" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M76,122 L62,150 L80,196 L94,204 L98,200 L86,180 L76,150 L96,124 Z" fill="url(#p25NewHorseShadow)"/>
+                                            <path d="M84,200 C88,208 98,210 104,206 L100,196 L86,196 Z" fill="url(#p25NewHoof)"/>
+                                        </g>
+
+                                        <!-- 3. الرجل الأمامية البعيدة المرفوعة والمثنية برشاقة (اليمنى) -->
+                                        <g stroke="#291206" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M188,116 L216,136 C224,142 224,152 216,160 L204,172 C196,176 190,174 186,180 L176,174 C178,166 184,162 192,162 L204,146 L176,130 Z" fill="url(#p25NewHorseCoat)"/>
+                                            <path d="M184,170 L176,166 L174,178 L182,180 Z" fill="url(#p25NewHoof)"/>
+                                        </g>
+
+                                        <!-- 4. الجسم الرئيسي الكستنائي الأصيل مع الرقبة والرجل الخلفية القريبة والأمامية القريبة -->
+                                        <g stroke="#291206" stroke-width="2.4" stroke-linejoin="round">
+                                            <path d="M54,72 C68,54 96,52 122,60 C134,64 146,64 156,56 L190,14 C196,8 204,12 208,20 L216,20 C222,12 226,12 226,24 C228,36 228,46 234,62 C238,70 234,82 222,82 C214,82 210,74 206,66 L202,60 C200,72 204,88 210,104 C214,116 206,128 192,134 L178,140 L186,188 L194,204 L182,208 L174,188 L168,146 C158,136 150,128 144,128 C122,132 102,124 88,116 C78,128 66,144 58,156 L58,196 L64,206 L50,208 L46,194 L44,154 C46,136 52,126 52,114 C46,98 46,84 54,72 Z" fill="url(#p25NewHorseCoat)"/>
+
+                                            <!-- تظليل عضلي دافئ أسفل البطن والكتف والفخذ -->
+                                            <path d="M88,114 C106,122 126,124 146,122 C148,114 144,106 138,100 C128,112 108,116 88,114 Z" fill="#6b2205" stroke="none" opacity="0.65"/>
+                                            <path d="M188,108 C184,120 176,128 168,132 C178,132 192,128 202,116 Z" fill="#6b2205" stroke="none" opacity="0.55"/>
+                                            <path d="M62,72 C82,58 112,58 142,66" fill="none" stroke="#e07b39" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+                                            <path d="M168,70 C174,84 176,96 176,110 M194,64 C194,82 198,96 204,110" fill="none" stroke="#5c1f06" stroke-width="2" stroke-linecap="round"/>
+
+                                            <!-- الحافران القريبان (الخلفي الأيسر والأمامي الأيمن) -->
+                                            <path d="M48,202 C48,210 58,214 64,210 L63,200 L49,200 Z" fill="url(#p25NewHoof)"/>
+                                            <path d="M180,206 C184,215 196,216 202,211 L197,201 L182,202 Z" fill="url(#p25NewHoof)"/>
+                                        </g>
+
+                                        <!-- 5. الأذنان والعُرف الداكن المتموج على العنق والجبهة وملامح الوجه -->
+                                        <g stroke="#1b160d" stroke-width="2.1" stroke-linejoin="round">
+                                            <!-- العُرف المنسدل على طول الرقبة -->
+                                            <path d="M146,72 C142,64 148,54 156,48 L152,44 C156,36 164,36 168,32 L164,28 C170,22 178,16 196,12 C192,22 184,32 182,42 L176,48 C176,56 170,66 160,68 C156,74 150,76 146,72 Z" fill="url(#p25NewMane)"/>
+                                            <path d="M152,66 C160,54 168,40 182,22" fill="none" stroke="#665d42" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+                                            <!-- الأذنان المنتصبتان -->
+                                            <path d="M198,20 L204,6 L210,20 Z" fill="#a13d0e"/>
+                                            <path d="M214,22 L222,8 L225,24 Z" fill="#a13d0e"/>
+                                            <!-- الغرة الداكنة المنسدلة بين الأذنين على الجبهة -->
+                                            <path d="M206,18 C210,26 204,34 196,34 C206,38 216,34 218,24 C222,32 228,36 236,32 C230,28 228,20 222,16 Z" fill="url(#p25NewMane)"/>
+                                            <!-- العين المعبرة اللامعة والمنخار الداكن -->
+                                            <ellipse cx="211" cy="40" rx="4" ry="2.8" transform="rotate(18 211 40)" fill="#ffffff"/>
+                                            <circle cx="211.5" cy="40" r="2.1" fill="#18181b"/>
+                                            <circle cx="210.8" cy="39.3" r="0.8" fill="#ffffff" stroke="none"/>
+                                            <ellipse cx="224" cy="70" rx="3.4" ry="4.4" transform="rotate(-14 224 70)" fill="#3b1204"/>
+                                            <path d="M214,79 Q224,82 232,76" fill="none" stroke="#3b1204" stroke-width="1.8" stroke-linecap="round"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                                <div class="text-center">
+                                    <span class="sentence-text en-text block text-base font-black text-slate-900">horse</span>
+                                    <span dir="rtl" class="block text-xs font-bold text-teal-700">حصان</span>
+                                </div>
+                            </div>
+
+                            <!-- صورة 3: Swooping Falcon (الصقر المحلّق الجارح بجناحيه المفرودين ومخالبه الحادة مطابق تماماً للصورة المرفقة) -->
+                            <div id="pic-falcon" onclick="speakVocabWord('falcon', 'Falcon.', 'pic-falcon', '/ˈfælkən/')" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-amber-50/50 rounded-3xl border-2 border-teal-200 hover:border-amber-400 p-3 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-gradient-to-b from-sky-50/80 via-white to-amber-50/65 border border-teal-100 flex items-center justify-center p-1">
+                                    <svg viewBox="0 0 245 215" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float group-hover:scale-105 transition-transform drop-shadow-sm">
+                                        <defs>
+                                            <linearGradient id="p25NewFalWing" x1="10%" y1="0%" x2="90%" y2="100%">
+                                                <stop offset="0%" stop-color="#c97b38"/>
+                                                <stop offset="50%" stop-color="#8c4416"/>
+                                                <stop offset="100%" stop-color="#3c1506"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewFalBody" x1="20%" y1="0%" x2="80%" y2="100%">
+                                                <stop offset="0%" stop-color="#d48a46"/>
+                                                <stop offset="55%" stop-color="#9e521d"/>
+                                                <stop offset="100%" stop-color="#4e1e08"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewFalChest" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#fef3c7"/>
+                                                <stop offset="65%" stop-color="#f3d49b"/>
+                                                <stop offset="100%" stop-color="#c78b4a"/>
+                                            </linearGradient>
+                                        </defs>
+
+                                        <!-- 1. الجناح الأيمن الخلفي المرفوع للأعلى واليمين -->
+                                        <g stroke="#290e04" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+                                            <path d="M138,80 C150,52 174,26 198,12 L192,32 L206,24 C208,46 196,68 176,84 L152,92 Z" fill="url(#p25NewFalWing)"/>
+                                            <path d="M144,72 C158,54 176,34 194,20 M152,78 C168,62 184,46 198,34 M160,82 C176,70 188,58 196,48" fill="none" stroke="#290e04" stroke-width="2.2"/>
+                                            <path d="M142,74 C150,58 164,42 178,30" fill="none" stroke="#f3c083" stroke-width="2.2" opacity="0.7"/>
+                                        </g>
+
+                                        <!-- 2. الذيل المروحي العريض المخطط بالعرض في الأسفل يساراً -->
+                                        <g stroke="#290e04" stroke-width="2.4" stroke-linejoin="round">
+                                            <path d="M118,128 L24,140 L48,148 L24,158 L54,162 L32,172 L64,170 L46,184 L82,174 L68,190 L104,172 L94,186 L128,146 Z" fill="url(#p25NewFalWing)"/>
+                                            <path d="M40,145 L108,136 M46,158 L110,144 M54,170 L112,152" fill="none" stroke="#f3c083" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/>
+                                        </g>
+
+                                        <!-- 3. المخلبان القويان الممدودان للأمام والأسفل أثناء الانقضاض -->
+                                        <g stroke="#290e04" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+                                            <!-- الرجل والمخلب البعيد (يمين) -->
+                                            <path d="M162,146 L186,156 C194,152 204,156 204,164 L198,162 C198,168 192,172 186,172 L180,164 L176,174 L182,178 L174,180 C170,174 170,166 174,160 L158,154 Z" fill="#e5b887"/>
+                                            <path d="M202,162 C206,166 204,171 199,173 M195,168 C197,172 194,176 189,176 M180,178 C184,180 186,178 187,175" fill="none" stroke="#18181b" stroke-width="2.4"/>
+
+                                            <!-- الرجل والمخلب القريب (يسار) -->
+                                            <path d="M148,154 L164,172 C172,170 180,176 178,186 L172,182 C172,190 166,194 160,194 L158,184 L152,188 L156,194 L148,194 C144,186 146,178 152,174 L140,160 Z" fill="#f0c89a"/>
+                                            <path d="M176,184 C179,189 175,194 170,194 M168,190 C168,195 164,197 159,196 M148,192 C145,195 148,198 152,197" fill="none" stroke="#18181b" stroke-width="2.4"/>
+                                        </g>
+
+                                        <!-- 4. الجذع العضلي وصدر الصقر ورأسه الحاد ومنقاره المعقوف -->
+                                        <g stroke="#290e04" stroke-width="2.4" stroke-linejoin="round">
+                                            <!-- الجسم والفخذ المكسو بالريش -->
+                                            <path d="M108,128 C120,110 144,96 172,90 C192,86 208,92 214,106 L202,120 C190,126 178,136 170,146 L160,162 L152,150 L144,168 L138,154 L132,166 L128,146 L112,148 Z" fill="url(#p25NewFalBody)"/>
+                                            <!-- ريش الصدر والعنق الكريمي الفاتح -->
+                                            <path d="M158,136 C168,118 180,104 198,104 C206,106 212,110 212,116 C198,120 184,132 174,142 L166,136 Z" fill="url(#p25NewFalChest)"/>
+                                            <!-- لمعة ريش عضلة الفخذ -->
+                                            <path d="M138,122 C148,124 154,134 152,148" fill="none" stroke="#f7d5a8" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+                                            <!-- الرأس والحاجب الحاد والعين الثاقبة -->
+                                            <path d="M174,90 C188,84 206,88 214,102 C206,102 198,100 188,102 Z" fill="#c97b38"/>
+                                            <path d="M188,97 L204,102 L198,106 L190,103 Z" fill="#290e04"/>
+                                            <circle cx="197" cy="102" r="2.6" fill="#ffffff" stroke="none"/>
+                                            <circle cx="198" cy="102" r="1.4" fill="#0f172a" stroke="none"/>
+                                            <!-- المنقار الرمادي الحاد المعقوف بقوة -->
+                                            <path d="M206,102 C216,100 224,108 220,120 C216,115 210,113 200,112 Z" fill="#94a3b8" stroke="#18181b" stroke-width="2.4" stroke-linejoin="round"/>
+                                            <path d="M204,110 C212,110 217,112 220,118" fill="none" stroke="#334155" stroke-width="1.8"/>
+                                        </g>
+
+                                        <!-- 5. الجناح الأيسر الأمامي الضخم المفرود بطبقات الريش -->
+                                        <g stroke="#290e04" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+                                            <path d="M168,108 C144,92 126,64 98,42 L50,12 L64,34 L24,22 L46,42 L18,40 L44,56 L16,58 L46,72 L22,76 L54,86 L34,92 L68,98 L48,106 L82,108 L68,116 L98,114 L88,124 L118,120 C134,116 152,114 168,108 Z" fill="url(#p25NewFalWing)"/>
+                                            <!-- خطوط طبقات الريش المضيئة والمظللة داخل الجناح الكبير -->
+                                            <path d="M56,22 C86,44 114,74 156,104" fill="none" stroke="#f7d5a8" stroke-width="3.2" opacity="0.82"/>
+                                            <path d="M40,42 C72,56 106,82 146,108 M34,60 C68,72 102,90 136,112 M44,82 C74,90 102,100 128,114" fill="none" stroke="#290e04" stroke-width="2"/>
+                                            <path d="M62,38 C86,52 108,74 134,98" fill="none" stroke="#e59a54" stroke-width="2.6" opacity="0.75"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                                <div class="text-center">
+                                    <span class="sentence-text en-text block text-base font-black text-slate-900">falcon</span>
+                                    <span dir="rtl" class="block text-xs font-bold text-teal-700">صقر</span>
+                                </div>
+                            </div>
+
+                            <!-- صورة 4: Grey Rocky Boulder Formation (الصخرة الرمادية المنحوتة بتفاصيلها والعشب الأخضر مطابق تماماً للصورة المرفقة) -->
+                            <div id="pic-rock" onclick="speakVocabWord('rock', 'Rock.', 'pic-rock', '/rɒk/')" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-emerald-50/45 rounded-3xl border-2 border-teal-200 hover:border-amber-400 p-3 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-gradient-to-b from-sky-50/75 via-slate-50 to-emerald-50/70 border border-teal-100 flex items-center justify-center p-1.5">
+                                    <svg viewBox="0 0 240 215" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-sm">
+                                        <defs>
+                                            <linearGradient id="p25NewRockLight" x1="15%" y1="0%" x2="85%" y2="100%">
+                                                <stop offset="0%" stop-color="#e5eaee"/>
+                                                <stop offset="55%" stop-color="#b9c3cb"/>
+                                                <stop offset="100%" stop-color="#8b98a3"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewRockMid" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#a7b3bd"/>
+                                                <stop offset="55%" stop-color="#768491"/>
+                                                <stop offset="100%" stop-color="#4e5b67"/>
+                                            </linearGradient>
+                                            <linearGradient id="p25NewRockDark" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#586673"/>
+                                                <stop offset="100%" stop-color="#2c3742"/>
+                                            </linearGradient>
+                                        </defs>
+
+                                        <!-- القاعدة العشبية الخضراء الناعمة والظل -->
+                                        <ellipse cx="120" cy="186" rx="102" ry="16" fill="#a3c962" opacity="0.85"/>
+                                        <ellipse cx="120" cy="189" rx="92" ry="11" fill="#6ca034" opacity="0.45"/>
+
+                                        <!-- 1. الكتلة الصخرية العلوية اليسرى الشاهقة -->
+                                        <g stroke="#242e38" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M40,86 L34,64 L48,40 L94,16 L118,16 L130,38 L134,58 L98,94 L50,96 Z" fill="url(#p25NewRockLight)"/>
+                                            <!-- الوجه الجانبي الأيمن المظلل للكتلة العلوية -->
+                                            <polygon points="104,22 118,16 130,38 134,58 106,82 96,46" fill="url(#p25NewRockDark)"/>
+                                            <!-- وجه صخري أمامي منقوش بظل ناعم -->
+                                            <polygon points="48,60 88,46 106,62 98,94 50,96" fill="url(#p25NewRockMid)"/>
+                                            <path d="M48,60 L88,46 L104,24" fill="none" stroke="#f8fafc" stroke-width="2.6" stroke-linecap="round"/>
+                                        </g>
+
+                                        <!-- 2. الكتلة الصخرية المتوسطة اليمنى العلوية -->
+                                        <g stroke="#242e38" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M102,94 L112,66 L132,48 L158,44 L178,64 L188,108 L154,126 L104,108 Z" fill="url(#p25NewRockLight)"/>
+                                            <polygon points="154,54 178,64 188,108 158,120 144,82" fill="url(#p25NewRockDark)"/>
+                                            <polygon points="102,94 146,80 176,72 182,88 148,102 104,108" fill="url(#p25NewRockMid)"/>
+                                            <path d="M114,66 L142,58 L166,52" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+                                        </g>
+
+                                        <!-- 3. الكتلة اليسرى السفلية المكدسة -->
+                                        <g stroke="#242e38" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M18,176 L26,138 L36,120 L30,104 L42,90 L98,86 L92,168 L30,180 Z" fill="url(#p25NewRockMid)"/>
+                                            <polygon points="36,120 70,114 82,138 66,162 34,154" fill="url(#p25NewRockLight)"/>
+                                            <polygon points="74,94 98,86 92,148 74,142" fill="url(#p25NewRockDark)"/>
+                                        </g>
+
+                                        <!-- 4. الكتلة المركزية البارزة بوجوهها الحادة -->
+                                        <g stroke="#242e38" stroke-width="2.2" stroke-linejoin="round">
+                                            <path d="M88,120 L110,102 L158,88 L174,106 L168,144 L144,178 L98,176 L88,144 Z" fill="url(#p25NewRockLight)"/>
+                                            <!-- الوجه الأيمن الداكن للكتلة المركزية -->
+                                            <polygon points="148,116 174,106 168,144 144,178 128,176" fill="url(#p25NewRockDark)"/>
+                                            <!-- الوجه الأمامي المتوسط -->
+                                            <polygon points="88,120 132,112 148,116 130,174 96,172" fill="url(#p25NewRockMid)"/>
+                                            <path d="M94,118 L138,104 L164,96" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+                                        </g>
+
+                                        <!-- 5. الكتلتان الصخريتان الصغيرتان أسفل اليمين وأسفل اليسار -->
+                                        <g stroke="#242e38" stroke-width="2.2" stroke-linejoin="round">
+                                            <!-- الصخرة السفلية اليمنى العليا -->
+                                            <path d="M162,132 L188,118 L216,126 L222,158 L194,172 L152,174 Z" fill="url(#p25NewRockMid)"/>
+                                            <polygon points="164,130 190,118 214,126 196,138 172,138" fill="url(#p25NewRockLight)"/>
+                                            <polygon points="196,138 216,126 222,158 194,172" fill="url(#p25NewRockDark)"/>
+                                            <!-- الصخرة السفلية اليمنى الأمامية -->
+                                            <path d="M166,178 L184,160 L214,158 L220,176 L206,184 L168,184 Z" fill="url(#p25NewRockMid)"/>
+                                            <polygon points="172,174 186,160 212,158 198,170" fill="url(#p25NewRockLight)"/>
+
+                                            <!-- الصخرة الأمامية اليسرى -->
+                                            <path d="M32,182 L40,152 L58,142 L78,158 L84,184 L52,188 Z" fill="url(#p25NewRockLight)"/>
+                                            <polygon points="62,154 78,158 84,184 56,188" fill="url(#p25NewRockDark)"/>
+                                            <!-- صخرة صغيرة وسط اليسار -->
+                                            <path d="M84,154 L100,148 L110,164 L104,184 L86,182 Z" fill="url(#p25NewRockMid)"/>
+                                        </g>
+
+                                        <!-- 6. نباتات متسلقة وأعشاب خضراء زاهية وحصى صغيرة حول القاعدة -->
+                                        <g>
+                                            <!-- أوراق خضراء صغيرة تنمو داخل شقوق الصخرة -->
+                                            <g fill="#84cc16" stroke="#365314" stroke-width="1">
+                                                <circle cx="152" cy="116" r="3"/><circle cx="147" cy="124" r="3.4"/>
+                                                <circle cx="154" cy="128" r="2.6"/><circle cx="144" cy="133" r="2.8"/>
+                                                <circle cx="182" cy="148" r="3"/><circle cx="176" cy="154" r="2.8"/>
+                                                <circle cx="170" cy="158" r="2.4"/><circle cx="72" cy="164" r="2.2"/>
+                                            </g>
+                                            <!-- خصلات العشب الأخضر الطازج عند القاعدة -->
+                                            <g fill="#65a30d" stroke="#365314" stroke-width="1.2" stroke-linejoin="round">
+                                                <path d="M22,182 L16,168 L26,178 L28,164 L32,182 Z"/>
+                                                <path d="M98,184 L96,170 L104,180 L108,164 L112,182 L118,172 L118,186 Z"/>
+                                                <path d="M138,184 L132,172 L144,180 L146,164 L152,180 L160,166 L160,184 Z"/>
+                                                <path d="M214,182 L218,166 L222,178 L228,168 L224,182 Z"/>
+                                            </g>
+                                            <!-- حصى صغيرة متناثرة في المقدمة -->
+                                            <g fill="#8b98a3" stroke="#242e38" stroke-width="1.8">
+                                                <ellipse cx="18" cy="184" rx="7" ry="4"/>
+                                                <ellipse cx="68" cy="192" rx="6" ry="3.5"/>
+                                                <ellipse cx="118" cy="194" rx="8.5" ry="5"/>
+                                                <path d="M136,196 C140,186 158,184 166,194 L154,198 Z"/>
+                                                <ellipse cx="168" cy="200" rx="10" ry="5.5"/>
+                                                <ellipse cx="222" cy="184" rx="7" ry="3.8"/>
+                                            </g>
+                                        </g>
+                                    </svg>
+                                </div>
+                                <div class="text-center">
+                                    <span class="sentence-text en-text block text-base font-black text-slate-900">rock</span>
+                                    <span dir="rtl" class="block text-xs font-bold text-teal-700">صخرة</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- ========================================== -->
+                    <!-- خاتمة الأنشودة الطريفة: Try photography! I have no camera and don't know how! -->
+                    <!-- ========================================== -->
+                    <div id="photography-finale" onclick="speakPhotographyFinale()" class="sentence-box clickable-phrase bg-gradient-to-r from-amber-100 via-yellow-50 to-orange-100 rounded-[1.7rem] border-2 border-amber-400 hover:border-teal-500 p-4 sm:p-5 shadow-md flex flex-col sm:flex-row items-center justify-between gap-4 group">
+                        <div class="w-20 h-20 rounded-2xl bg-white border-2 border-amber-300 shadow-sm flex items-center justify-center shrink-0">
+                            <!-- SVG: Cute Camera Icon -->
+                            <svg viewBox="0 0 110 95" class="w-16 h-16 animate-float group-hover:scale-110 transition-transform">
+                                <rect x="12" y="24" width="86" height="58" rx="12" fill="#0f766e" stroke="#134e4a" stroke-width="3"/>
+                                <path d="M36,24 L43,12 L67,12 L74,24 Z" fill="#14b8a6" stroke="#134e4a" stroke-width="2.8" stroke-linejoin="round"/>
+                                <rect x="20" y="17" width="12" height="7" rx="2.5" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+                                <circle cx="55" cy="53" r="20" fill="#e2e8f0" stroke="#134e4a" stroke-width="3"/>
+                                <circle cx="55" cy="53" r="13" fill="#1e293b"/>
+                                <circle cx="55" cy="53" r="6" fill="#38bdf8"/>
+                                <circle cx="51" cy="49" r="3" fill="#ffffff"/>
+                                <circle cx="83" cy="36" r="4.5" fill="#fde047" stroke="#78350f" stroke-width="1.6"/>
+                            </svg>
+                        </div>
+
+                        <div dir="ltr" class="flex-1 text-center space-y-1.5">
+                            <p class="sentence-text en-text text-xl sm:text-2xl font-black text-teal-900">
+                                <span class="text-rose-600">Try photography!</span><br class="sm:hidden">
+                                <span class="sm:ml-2">I have no <span class="text-amber-700">camera</span> and don't know how!</span>
+                            </p>
+                            <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-950">
+                                جرّب التصوير الفوتوغرافي! — ليس لدي كاميرا ولا أعرف كيف! 📸😄
+                            </p>
+                        </div>
+
+                        <button type="button" onclick="event.stopPropagation(); speakPhotographyFinale()" class="tactile-btn w-12 h-12 rounded-2xl bg-amber-400 hover:bg-amber-300 text-teal-950 border-2 border-amber-500 flex items-center justify-center shadow-[0_3px_0_#b45309] shrink-0" title="استمع لخاتمة الأنشودة">
+                            <i class="fa-solid fa-volume-high text-lg"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثاني: I Can ... (أهداف الوحدة GOAL 23 & GOAL 24 — متوسّطة ودون قراءة صوتية) -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-teal-300/90 overflow-hidden">
+            <div dir="ltr" class="bg-gradient-to-r from-teal-600 via-cyan-600 to-emerald-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="w-11 h-11 rounded-2xl bg-amber-300 text-teal-950 flex items-center justify-center font-black text-2xl shadow-md shrink-0">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                        <h3 class="en-text text-2xl sm:text-3xl font-black tracking-wide">I Can ...</h3>
+                        <span dir="rtl" class="text-xs text-teal-100 font-bold block">تقييم ذاتي للطالب • ضع علامة (✓) بعد إتقان كل هدف</span>
+                    </div>
+                </div>
+            </div>
+
+            <div dir="ltr" class="p-5 sm:p-6 bg-gradient-to-b from-teal-50/55 to-white space-y-4">
+                <!-- GOAL 23 -->
+                <div id="goal-card-23" class="bg-white border-2 border-teal-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • read and write words with <span class="text-rose-600">oi, oy</span>; coin, boy, <span class="text-sky-600">ere, ear, air</span>; where, bear, hair.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع قراءة وكتابة كلمات تحتوي على (<span class="en-text">oi, oy, ere, ear, air</span>) مثل: <span class="en-text">coin, boy, where, bear, hair</span>.</p>
+                    </div>
+                    <button type="button" id="goal-btn-23" onclick="toggleGoal(23)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 23">
+                        <span id="goal-check-23" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 23</span>
+                    </button>
+                </div>
+
+                <!-- GOAL 24 -->
+                <div id="goal-card-24" class="bg-white border-2 border-teal-200 rounded-2xl p-4 sm:px-5 flex items-center justify-between gap-4 shadow-sm">
+                    <div class="space-y-1 flex-1 text-center">
+                        <p class="en-text text-lg sm:text-xl font-extrabold text-slate-900 text-center">
+                            • match and chant the <span class="italic text-teal-700">I'd like to ... but</span> chant.
+                        </p>
+                        <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 text-center">أستطيع توصيل وإنشاد أنشودة (<span class="en-text">I'd like to ... but</span>).</p>
+                    </div>
+                    <button type="button" id="goal-btn-24" onclick="toggleGoal(24)" class="tactile-btn flex flex-col items-center justify-center w-20 h-16 rounded-2xl border-2 border-indigo-400 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shrink-0 shadow-sm overflow-hidden" title="حدد عند إتقان الهدف 24">
+                        <span id="goal-check-24" class="flex-1 flex items-center justify-center text-2xl text-slate-300 font-black">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="w-full bg-indigo-700 text-white text-[10px] font-black py-0.5 text-center en-text">GOAL 24</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- شارة رقم الصفحة والوحدة: UNIT 3 • PAGE 25 + Now go to page 55 -->
+        <!-- ========================================== -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-1">
+            <div dir="ltr" onclick="speakText('Unit 3, Page 25. Challenge Time!')" title="اضغط للاستماع لرقم الصفحة" class="clickable-phrase bg-[#fffbeb] border-2 border-amber-200 rounded-3xl p-3.5 sm:px-7 shadow-md inline-flex items-center gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-teal-600 via-cyan-600 to-sky-600 text-white font-black text-2xl flex items-center justify-center shadow-md shrink-0 en-text">
+                    25
+                </div>
+                <div class="text-left">
+                    <div class="en-text text-lg sm:text-xl font-black text-teal-900 tracking-wide flex items-center gap-1.5">
+                        <span>UNIT 3</span>
+                        <span class="text-teal-500">•</span>
+                        <span>PAGE <span class="text-teal-600">25</span></span>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-800 mt-0.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open text-teal-600"></i>
+                        <span>صفحة ٢٥ • كتاب الطالب</span>
+                    </p>
+                </div>
+            </div>
+
+            <div dir="ltr" onclick="speakText('Now go to page 55.')" class="clickable-phrase bg-gradient-to-r from-teal-600 to-cyan-600 text-white rounded-full px-5 py-3 shadow-md inline-flex items-center gap-2.5 border-2 border-teal-200">
+                <i class="fa-solid fa-arrow-right-long text-amber-300"></i>
+                <span class="en-text font-black text-sm sm:text-base">Now go to page 55</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل تعليمي -->
+    <footer class="max-w-7xl mx-auto px-4 pt-8 pb-4 text-center">
+        <div class="bg-white/90 border border-teal-200/80 rounded-2xl py-3 px-6 inline-flex flex-wrap items-center justify-center gap-3 shadow-sm text-xs sm:text-sm text-slate-600">
+            <span class="en-text font-extrabold text-teal-700 tracking-wide">LANGUA LEARN</span>
+            <span class="text-slate-300">•</span>
+            <span class="font-bold text-slate-700">جميع الحقوق محفوظة للأستاذ: ماجد سعد السويهري</span>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- البرمجة التفاعلية ونظام الصوت التعليمي الهادئ -->
+    <!-- ========================================== -->
+    <script>
+        // ==========================================
+        // بيانات التوصيل التفاعلي لأنشودة (I'd like to ... but) — 8 جمل مطابقة 100% للكتاب
+        // ==========================================
+        const leftParts = [
+            { id: 'tennis', text: "I'd like to play tennis", ar: 'أود أن ألعب التنس', matchKey: 'racket', color: '#f97316' },
+            { id: 'falconing', text: "I'd like to try falconing", ar: 'أود أن أجرب الصقارة', matchKey: 'falcon', color: '#0d9488' },
+            { id: 'riding', text: "I'd like to try riding", ar: 'أود أن أجرب ركوب الخيل', matchKey: 'horse', color: '#8b5cf6' },
+            { id: 'scuba', text: "I'd like to try scuba diving", ar: 'أود أن أجرب الغوص', matchKey: 'sea', color: '#0284c7' },
+            { id: 'rock', text: "I'd like to try rock climbing", ar: 'أود أن أجرب تسلق الصخور', matchKey: 'rock', color: '#b45309' },
+            { id: 'sky', text: "I'd like to try sky diving", ar: 'أود أن أجرب القفز المظلي', matchKey: 'plane', color: '#ec4899' },
+            { id: 'cooking', text: "I'd like to try cooking", ar: 'أود أن أجرب الطبخ', matchKey: 'how', color: '#16a34a' },
+            { id: 'painting', text: "I'd like to try painting", ar: 'أود أن أجرب الرسم بالألوان', matchKey: 'how', color: '#e11d48' }
+        ];
+
+        // العمود الأيمن بنفس ترتيب كتاب الطالب بالضبط (مع دعم تطابق cooking و painting مع أي من العبارتين المتطابقتين "but don't know how.")
+        const rightParts = [
+            { id: 'r-rock', text: 'but there is no rock.', ar: 'ولكن لا توجد صخرة.', matchKey: 'rock' },
+            { id: 'r-how-1', text: "but don't know how.", ar: 'ولكن لا أعرف كيف.', matchKey: 'how' },
+            { id: 'r-horse', text: 'but I have no horse.', ar: 'ولكن ليس لدي حصان.', matchKey: 'horse' },
+            { id: 'r-falcon', text: 'but I have no falcon.', ar: 'ولكن ليس لدي صقر.', matchKey: 'falcon' },
+            { id: 'r-sea', text: 'but there is no sea.', ar: 'ولكن لا يوجد بحر.', matchKey: 'sea' },
+            { id: 'r-plane', text: 'but there is no plane.', ar: 'ولكن لا توجد طائرة.', matchKey: 'plane' },
+            { id: 'r-racket', text: 'but I have no racket.', ar: 'ولكن ليس لدي مضرب.', matchKey: 'racket' },
+            { id: 'r-how-2', text: "but don't know how.", ar: 'ولكن لا أعرف كيف.', matchKey: 'how' }
+        ];
+
+        const leftById = {};
+        leftParts.forEach(item => { leftById[item.id] = item; });
+        const rightById = {};
+        rightParts.forEach(item => { rightById[item.id] = item; });
+
+        // خريطة التوصيلات المكتملة: leftId -> rightId
+        const matchedPairs = {};
+        let selectedLeftId = null;
+        let selectedRightId = null;
+
+        // ==========================================
+        // نظام النجوم والمؤثرات التشجيعية اللطيفة
+        // ==========================================
+        const completedTasks = new Set();
+        const TOTAL_TASKS = 11; // 8 جمل توصيل + 1 خاتمة التصوير + هدفان (GOAL 23 & GOAL 24)
+
+        function markTaskCompleted(taskKey) {
+            const wasNew = !completedTasks.has(taskKey);
+            completedTasks.add(taskKey);
+            updateStarsUI();
+            if (wasNew && completedTasks.size === TOTAL_TASKS) {
+                launchConfetti(54);
+                playCelebrationChime(true);
+                showToast('رائع يا بطل! أتممت الوحدة الثالثة وصفحة التحدي بالكامل وحصلت على 11/11 نجمة! 🏆🌟');
+            } else if (wasNew) {
+                playCelebrationChime(false);
+            }
+        }
+
+        function removeTaskCompleted(taskKey) {
+            completedTasks.delete(taskKey);
+            updateStarsUI();
+        }
+
+        function updateStarsUI() {
+            const scoreEl = document.getElementById('stars-score-text');
+            const barEl = document.getElementById('stars-progress-bar');
+            const pillEl = document.getElementById('star-progress-pill');
+            const count = completedTasks.size;
+            if (scoreEl) scoreEl.textContent = `${count} / ${TOTAL_TASKS}`;
+            if (barEl) barEl.style.width = `${Math.round((count / TOTAL_TASKS) * 100)}%`;
+            if (pillEl) {
+                pillEl.classList.remove('pop-success');
+                void pillEl.offsetWidth;
+                pillEl.classList.add('pop-success');
+            }
+        }
+
+        let audioCtx = null;
+        function playCelebrationChime(isGrand = false) {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const notes = isGrand ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880];
+                const now = audioCtx.currentTime;
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.08 + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.08);
+                    osc.stop(now + idx * 0.08 + 0.3);
+                });
+            } catch (e) {}
+        }
+
+        function playGentleTryAgainTone() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, now);
+                osc.frequency.exponentialRampToValueAtTime(210, now + 0.18);
+                gain.gain.setValueAtTime(0.06, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + 0.22);
+            } catch (e) {}
+        }
+
+        function launchConfetti(count = 28) {
+            const colors = ['#0d9488', '#f59e0b', '#e11d48', '#2563eb', '#84cc16', '#facc15'];
+            for (let i = 0; i < count; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = `${Math.random() * 100}vw`;
+                piece.style.backgroundColor = colors[i % colors.length];
+                piece.style.animationDelay = `${Math.random() * 0.5}s`;
+                piece.style.animationDuration = `${1.9 + Math.random() * 1.2}s`;
+                document.body.appendChild(piece);
+                setTimeout(() => piece.remove(), 3400);
+            }
+        }
+
+        // ==========================================
+        // بناء لوحة التوصيل الثنائية ورسم خطوط SVG المنحنية
+        // ==========================================
+        function buildMatchBoard() {
+            const leftCol = document.getElementById('left-col');
+            const rightCol = document.getElementById('right-col');
+            if (!leftCol || !rightCol) return;
+
+            leftCol.innerHTML = leftParts.map((item, idx) => `
+                <button type="button" id="left-${item.id}" onclick="handleLeftClick('${item.id}')" class="sentence-box left-match-btn tactile-btn w-full bg-white hover:bg-teal-50/70 border-2 border-teal-200 hover:border-amber-400 rounded-2xl px-2.5 sm:px-4 py-2.5 sm:py-3 text-left shadow-sm flex items-center justify-between gap-2 relative">
+                    <div class="flex-1 min-w-0">
+                        <span class="sentence-text en-text block text-xs sm:text-base md:text-lg font-black text-slate-900 leading-snug">${item.text}</span>
+                        <span dir="rtl" class="block text-[10px] sm:text-xs font-bold text-slate-500 mt-0.5 text-center sm:text-right">${item.ar}</span>
+                    </div>
+                    <span id="dot-left-${item.id}" class="w-3.5 h-3.5 rounded-full border-2 border-teal-400 bg-white shrink-0 shadow-inner"></span>
+                </button>
+            `).join('');
+
+            rightCol.innerHTML = rightParts.map((item) => `
+                <button type="button" id="right-${item.id}" onclick="handleRightClick('${item.id}')" class="sentence-box right-match-btn tactile-btn w-full bg-white hover:bg-amber-50/70 border-2 border-sky-200 hover:border-amber-400 rounded-2xl px-2.5 sm:px-4 py-2.5 sm:py-3 text-left shadow-sm flex items-center justify-between gap-2 relative">
+                    <span id="dot-right-${item.id}" class="w-3.5 h-3.5 rounded-full border-2 border-sky-400 bg-white shrink-0 shadow-inner"></span>
+                    <div class="flex-1 min-w-0">
+                        <span class="sentence-text en-text block text-xs sm:text-base md:text-lg font-black text-slate-900 leading-snug">${item.text}</span>
+                        <span dir="rtl" class="block text-[10px] sm:text-xs font-bold text-slate-500 mt-0.5 text-center sm:text-right">${item.ar}</span>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function isRightMatched(rightId) {
+            return Object.values(matchedPairs).includes(rightId);
+        }
+
+        function findLeftForRight(rightId) {
+            return Object.keys(matchedPairs).find(k => matchedPairs[k] === rightId) || null;
+        }
+
+        function clearSelections() {
+            selectedLeftId = null;
+            selectedRightId = null;
+            document.querySelectorAll('.selected-match-card').forEach(el => el.classList.remove('selected-match-card'));
+        }
+
+        function handleLeftClick(leftId) {
+            const leftItem = leftById[leftId];
+            if (!leftItem) return;
+
+            // إذا كانت الجملة موصّلة مسبقاً ننطق الجملة المكتملة مع تظليل الطرفين
+            if (matchedPairs[leftId]) {
+                const rightItem = rightById[matchedPairs[leftId]];
+                speakText(`${leftItem.text}, ${rightItem.text}`, null, false, `left-${leftId}`, {
+                    secondCardId: `right-${rightItem.id}`
+                });
+                return;
+            }
+
+            // إذا كان الطالب قد اختار بطاقة من العمود الأيمن مسبقاً نتحقق من التطابق
+            if (selectedRightId) {
+                verifyPairMatch(leftId, selectedRightId);
+                return;
+            }
+
+            clearSelections();
+            selectedLeftId = leftId;
+            const btn = document.getElementById(`left-${leftId}`);
+            if (btn) btn.classList.add('selected-match-card');
+            speakText(leftItem.text);
+            showToast(`اختر الآن التكملة المناسبة لجملة (${leftItem.ar}) في العمود الأيمن!`);
+        }
+
+        function handleRightClick(rightId) {
+            const rightItem = rightById[rightId];
+            if (!rightItem) return;
+
+            if (isRightMatched(rightId)) {
+                const leftId = findLeftForRight(rightId);
+                const leftItem = leftById[leftId];
+                speakText(`${leftItem.text}, ${rightItem.text}`, null, false, `left-${leftId}`, {
+                    secondCardId: `right-${rightId}`
+                });
+                return;
+            }
+
+            if (selectedLeftId) {
+                verifyPairMatch(selectedLeftId, rightId);
+                return;
+            }
+
+            clearSelections();
+            selectedRightId = rightId;
+            const btn = document.getElementById(`right-${rightId}`);
+            if (btn) btn.classList.add('selected-match-card');
+            speakText(rightItem.text);
+            showToast(`اختر الآن بداية الجملة المناسبة لتكملة (${rightItem.ar}) في العمود الأيسر!`);
+        }
+
+        function verifyPairMatch(leftId, rightId) {
+            const leftItem = leftById[leftId];
+            const rightItem = rightById[rightId];
+            const leftEl = document.getElementById(`left-${leftId}`);
+            const rightEl = document.getElementById(`right-${rightId}`);
+            if (!leftItem || !rightItem) return;
+
+            if (leftEl) leftEl.classList.remove('shake', 'pop-success');
+            if (rightEl) rightEl.classList.remove('shake', 'pop-success');
+
+            if (leftItem.matchKey === rightItem.matchKey) {
+                clearSelections();
+                applyMatchedPairUI(leftId, rightId);
+                if (leftEl) leftEl.classList.add('pop-success');
+                if (rightEl) rightEl.classList.add('pop-success');
+                markTaskCompleted(`match-${leftId}`);
+                speakText(`${leftItem.text}, ${rightItem.text}`, null, false, `left-${leftId}`, {
+                    secondCardId: `right-${rightId}`
+                });
+                showToast(`ممتاز! ${leftItem.ar}، ${rightItem.ar} ⭐`);
+            } else {
+                playGentleTryAgainTone();
+                if (leftEl) { void leftEl.offsetWidth; leftEl.classList.add('shake'); }
+                if (rightEl) { void rightEl.offsetWidth; rightEl.classList.add('shake'); }
+                speakText('Try again!');
+                showToast('ليست هذه التكملة الصحيحة — فكّر في الأداة أو الشيء اللازم للنشاط وحاول مجدداً!');
+            }
+        }
+
+        function applyMatchedPairUI(leftId, rightId) {
+            matchedPairs[leftId] = rightId;
+            const leftItem = leftById[leftId];
+            const leftEl = document.getElementById(`left-${leftId}`);
+            const rightEl = document.getElementById(`right-${rightId}`);
+            const dotL = document.getElementById(`dot-left-${leftId}`);
+            const dotR = document.getElementById(`dot-right-${rightId}`);
+
+            if (leftEl) {
+                leftEl.classList.remove('border-teal-200', 'bg-white', 'selected-match-card');
+                leftEl.classList.add('border-emerald-400', 'bg-emerald-50/75');
+            }
+            if (rightEl) {
+                rightEl.classList.remove('border-sky-200', 'bg-white', 'selected-match-card');
+                rightEl.classList.add('border-emerald-400', 'bg-emerald-50/75');
+            }
+            if (dotL) {
+                dotL.style.backgroundColor = leftItem.color;
+                dotL.style.borderColor = leftItem.color;
+            }
+            if (dotR) {
+                dotR.style.backgroundColor = leftItem.color;
+                dotR.style.borderColor = leftItem.color;
+            }
+
+            const countEl = document.getElementById('chant-match-count');
+            if (countEl) countEl.textContent = `${Object.keys(matchedPairs).length} / 8`;
+            drawChantLines();
+        }
+
+        function drawChantLines() {
+            const board = document.getElementById('chant-match-board');
+            const svg = document.getElementById('chant-lines-svg');
+            if (!board || !svg) return;
+
+            const boardRect = board.getBoundingClientRect();
+            svg.innerHTML = '';
+
+            Object.keys(matchedPairs).forEach(leftId => {
+                const rightId = matchedPairs[leftId];
+                const leftItem = leftById[leftId];
+                const dotL = document.getElementById(`dot-left-${leftId}`);
+                const dotR = document.getElementById(`dot-right-${rightId}`);
+                if (!dotL || !dotR || !leftItem) return;
+
+                const rL = dotL.getBoundingClientRect();
+                const rR = dotR.getBoundingClientRect();
+
+                const x1 = (rL.left + rL.width / 2) - boardRect.left;
+                const y1 = (rL.top + rL.height / 2) - boardRect.top;
+                const x2 = (rR.left + rR.width / 2) - boardRect.left;
+                const y2 = (rR.top + rR.height / 2) - boardRect.top;
+                const dx = Math.abs(x2 - x1) * 0.48;
+
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`);
+                path.setAttribute('fill', 'none');
+                path.setAttribute('stroke', leftItem.color);
+                path.setAttribute('stroke-width', '3.8');
+                path.setAttribute('stroke-linecap', 'round');
+                path.setAttribute('opacity', '0.88');
+                path.setAttribute('class', 'match-svg-line');
+                svg.appendChild(path);
+            });
+        }
+
+        function solveAllMatches() {
+            clearSelections();
+            const defaultMap = {
+                tennis: 'r-racket',
+                falconing: 'r-falcon',
+                riding: 'r-horse',
+                scuba: 'r-sea',
+                rock: 'r-rock',
+                sky: 'r-plane',
+                cooking: 'r-how-1',
+                painting: 'r-how-2'
+            };
+            Object.keys(defaultMap).forEach(leftId => {
+                applyMatchedPairUI(leftId, defaultMap[leftId]);
+                completedTasks.add(`match-${leftId}`);
+            });
+            updateStarsUI();
+            playFullChant();
+        }
+
+        function resetAllMatches() {
+            stopAudio();
+            clearSelections();
+            Object.keys(matchedPairs).forEach(k => delete matchedPairs[k]);
+
+            leftParts.forEach(item => {
+                removeTaskCompleted(`match-${item.id}`);
+                const el = document.getElementById(`left-${item.id}`);
+                const dot = document.getElementById(`dot-left-${item.id}`);
+                if (el) {
+                    el.classList.remove('border-emerald-400', 'bg-emerald-50/75', 'pop-success', 'shake', 'selected-match-card');
+                    el.classList.add('border-teal-200', 'bg-white');
+                }
+                if (dot) {
+                    dot.style.backgroundColor = '#ffffff';
+                    dot.style.borderColor = '#2dd4bf';
+                }
+            });
+
+            rightParts.forEach(item => {
+                const el = document.getElementById(`right-${item.id}`);
+                const dot = document.getElementById(`dot-right-${item.id}`);
+                if (el) {
+                    el.classList.remove('border-emerald-400', 'bg-emerald-50/75', 'pop-success', 'shake', 'selected-match-card');
+                    el.classList.add('border-sky-200', 'bg-white');
+                }
+                if (dot) {
+                    dot.style.backgroundColor = '#ffffff';
+                    dot.style.borderColor = '#38bdf8';
+                }
+            });
+
+            const countEl = document.getElementById('chant-match-count');
+            if (countEl) countEl.textContent = '0 / 8';
+            drawChantLines();
+            showToast('تمت إعادة التوصيل للتدريب من جديد!');
+        }
+
+        function scrollToMatchBoard() {
+            const sec = document.getElementById('match-section');
+            if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // ==========================================
+        // تشغيل الأنشودة كاملة + خاتمة التصوير الفوتوغرافي
+        // ==========================================
+        function speakPhotographyFinale() {
+            markTaskCompleted('photography-finale');
+            speakText("Try photography! I have no camera and don't know how!", null, false, 'photography-finale');
+        }
+
+        async function playFullChant() {
+            const canonicalRightMap = {
+                tennis: 'r-racket',
+                falconing: 'r-falcon',
+                riding: 'r-horse',
+                scuba: 'r-sea',
+                rock: 'r-rock',
+                sky: 'r-plane',
+                cooking: 'r-how-1',
+                painting: 'r-how-2'
+            };
+
+            const seq = [
+                { text: "I'd like to, but!", cardId: null },
+                ...leftParts.map(item => {
+                    const rightId = matchedPairs[item.id] || canonicalRightMap[item.id];
+                    const rightItem = rightById[rightId];
+                    return {
+                        text: `${item.text}, ${rightItem.text}`,
+                        cardId: `left-${item.id}`,
+                        secondCardId: `right-${rightId}`
+                    };
+                }),
+                {
+                    text: "Try photography! I have no camera and don't know how!",
+                    cardId: 'photography-finale',
+                    taskKey: 'photography-finale'
+                }
+            ];
+            await playSpeechSequence(seq);
+        }
+
+        // ==========================================
+        // قسم I Can ... (GOAL 23 & GOAL 24 — بدون قراءة صوتية)
+        // ==========================================
+        const completedGoals = new Set();
+
+        function toggleGoal(goalNum) {
+            const card = document.getElementById(`goal-card-${goalNum}`);
+            const btn = document.getElementById(`goal-btn-${goalNum}`);
+            const check = document.getElementById(`goal-check-${goalNum}`);
+
+            if (completedGoals.has(goalNum)) {
+                completedGoals.delete(goalNum);
+                removeTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                    card.classList.add('border-teal-200');
+                }
+                if (btn) {
+                    btn.classList.remove('border-emerald-500', 'bg-emerald-100');
+                    btn.classList.add('border-indigo-400', 'bg-indigo-50');
+                }
+                if (check) {
+                    check.classList.remove('text-emerald-600');
+                    check.classList.add('text-slate-300');
+                }
+            } else {
+                completedGoals.add(goalNum);
+                markTaskCompleted(`goal-${goalNum}`);
+                if (card) {
+                    card.classList.remove('border-teal-200');
+                    card.classList.add('border-emerald-400', 'bg-emerald-50/50', 'pop-success');
+                }
+                if (btn) {
+                    btn.classList.remove('border-indigo-400', 'bg-indigo-50');
+                    btn.classList.add('border-emerald-500', 'bg-emerald-100');
+                }
+                if (check) {
+                    check.classList.remove('text-slate-300');
+                    check.classList.add('text-emerald-600');
+                }
+                showToast(`ممتاز! تم إتقان الهدف رقم ${goalNum} (GOAL ${goalNum})! ⭐`);
+            }
+        }
+
+        // ==========================================
+        // نظام الصوت التعليمي الهادئ للمعلمة (مطابق 100% للملفات السابقة)
+        // ==========================================
+        let preferMaleTeacher = false;
+        let isSlowTrainingMode = false;
+        let isSequencePlaying = false;
+        let activeTimeouts = [];
+        let speechSessionCounter = 0;
+
+        function getCurrentSpeechRate() {
+            return isSlowTrainingMode ? 0.65 : 0.76;
+        }
+
+        function showLiveReadingToast(txt) {
+            const toast = document.getElementById('liveReadingToast');
+            const wordEl = document.getElementById('toastWord');
+            const rateEl = document.getElementById('toastRateLabel');
+            if (rateEl) rateEl.innerText = `Calm Educational Voice (${getCurrentSpeechRate()}x):`;
+            if (wordEl) wordEl.innerText = txt;
+            if (toast) {
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function hideLiveReadingToast() {
+            const toast = document.getElementById('liveReadingToast');
+            if (toast) {
+                toast.classList.add('opacity-0', 'translate-y-8');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function toggleSpeechSpeed() {
+            isSlowTrainingMode = !isSlowTrainingMode;
+            const speedLabel = document.getElementById('speed-label');
+            if (speedLabel) {
+                speedLabel.textContent = isSlowTrainingMode ? 'بطيء جداً (0.65x)' : 'هادئ (0.76x)';
+            }
+            showToast(isSlowTrainingMode ? 'تم تفعيل النطق البطيء جداً للتدريب!' : 'تم تفعيل الصوت التعليمي الهادئ (0.76x)!');
+        }
+
+        function changeTeacherVoice(voiceMode) {
+            preferMaleTeacher = (voiceMode === 'calm-male');
+            stopAudio();
+            speakText("Hello! Let's match and chant together.");
+            showToast(preferMaleTeacher ? 'تم تفعيل صوت المعلم الهادئ' : 'تم تفعيل صوت المعلمة الهادئة');
+        }
+
+        function findCalmEducationalVoice(voicesList, preferMale = false) {
+            if (!voicesList || voicesList.length === 0) return null;
+            const enVoices = voicesList.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+            const pool = enVoices.length > 0 ? enVoices : voicesList;
+
+            const femalePriority = [
+                'emma online (natural)',
+                'ava online (natural)',
+                'jenny online (natural)',
+                'aria online (natural)',
+                'michelle online (natural)',
+                'ana online (natural)',
+                'clara online (natural)',
+                'sonia online (natural)',
+                'google uk english female',
+                'google us english',
+                'samantha',
+                'karen',
+                'moira',
+                'tessa'
+            ];
+
+            const malePriority = [
+                'william multilingual',
+                'william online (natural)',
+                'andrew online (natural)',
+                'liam online (natural)',
+                'ryan online (natural)',
+                'daniel',
+                'david',
+                'mark'
+            ];
+
+            const listToCheck = preferMale ? [...malePriority, ...femalePriority] : [...femalePriority, ...malePriority];
+            for (const key of listToCheck) {
+                const match = pool.find(v => v.name.toLowerCase().includes(key));
+                if (match) return match;
+            }
+            return pool[0] || null;
+        }
+
+        function setSpeakingUI(isSpeaking) {
+            const pulse = document.getElementById('teacher-pulse');
+            const stopBtn = document.getElementById('stop-audio-btn');
+            if (isSpeaking) {
+                if (pulse) pulse.classList.remove('hidden');
+                if (stopBtn) stopBtn.classList.remove('hidden');
+            } else {
+                if (pulse) pulse.classList.add('hidden');
+                if (stopBtn) stopBtn.classList.add('hidden');
+            }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.active-reading-box').forEach(el => {
+                el.classList.remove('active-reading-box');
+            });
+            document.querySelectorAll('.active-reading-text').forEach(el => {
+                el.classList.remove('active-reading-text');
+            });
+        }
+
+        function highlightCardById(cardId, secondCardId = null) {
+            clearHighlights();
+            [cardId, secondCardId].forEach((id, idx) => {
+                if (!id) return;
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.classList.add('active-reading-box');
+                const innerText = el.querySelector('.sentence-text');
+                if (innerText) innerText.classList.add('active-reading-text');
+                if (idx === 0) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            });
+        }
+
+        function stopAudio() {
+            isSequencePlaying = false;
+            speechSessionCounter++;
+            activeTimeouts.forEach(t => {
+                clearTimeout(t);
+                clearInterval(t);
+            });
+            activeTimeouts = [];
+
+            if ('speechSynthesis' in window) {
+                try {
+                    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+                        window.speechSynthesis.cancel();
+                    }
+                } catch (e) {}
+            }
+            clearHighlights();
+            hideLiveReadingToast();
+            setSpeakingUI(false);
+        }
+
+        // تنشيط قناة الصوت بصمت تام قبل النطق لمنع اقتصاص الحرف الأول في الكلمات القصيرة
+        function warmUpAudioChannel() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                gain.gain.setValueAtTime(0.00001, audioCtx.currentTime);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.08);
+            } catch (e) {}
+        }
+
+        function speakVocabWord(displayWord, spokenText, cardId = null, ipa = '') {
+            const label = ipa ? `${displayWord}  ${ipa}` : displayWord;
+            const vocabRate = isSlowTrainingMode ? 0.72 : 0.84;
+            const vocabPitch = preferMaleTeacher ? 0.96 : 1.0;
+            return speakText(spokenText, null, false, cardId, {
+                displayLabel: label,
+                rateOverride: vocabRate,
+                pitchOverride: vocabPitch
+            });
+        }
+
+        function speakText(text, btnElement = null, keepSequenceState = false, highlightCardId = null, options = null) {
+            return new Promise((resolve) => {
+                try {
+                    let needsCancelDelay = false;
+                    if (!keepSequenceState) {
+                        if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+                            needsCancelDelay = true;
+                        }
+                        stopAudio();
+                    }
+
+                    warmUpAudioChannel();
+
+                    const mySession = speechSessionCounter;
+                    const rate = (options && options.rateOverride) ? options.rateOverride : getCurrentSpeechRate();
+                    const pitch = (options && options.pitchOverride) ? options.pitchOverride : (preferMaleTeacher ? 0.94 : 1.04);
+                    const toastText = (options && options.displayLabel) ? options.displayLabel : text;
+                    const secondCardId = (options && options.secondCardId) ? options.secondCardId : null;
+
+                    if (highlightCardId) {
+                        highlightCardById(highlightCardId, secondCardId);
+                    } else {
+                        clearHighlights();
+                    }
+                    showLiveReadingToast(toastText);
+                    setSpeakingUI(true);
+
+                    let finished = false;
+                    let safetyTimer = null;
+                    const finishOnce = () => {
+                        if (finished) return;
+                        finished = true;
+                        if (safetyTimer) clearTimeout(safetyTimer);
+                        if (!keepSequenceState && mySession === speechSessionCounter) {
+                            clearHighlights();
+                            hideLiveReadingToast();
+                            setSpeakingUI(false);
+                        }
+                        resolve();
+                    };
+
+                    const words = text.trim().split(/\s+/).filter(Boolean).length;
+                    const safetyMs = Math.max(2200, Math.round((words / rate) * 760) + 1900);
+                    safetyTimer = setTimeout(finishOnce, safetyMs);
+                    activeTimeouts.push(safetyTimer);
+
+                    if (!('speechSynthesis' in window)) {
+                        return;
+                    }
+
+                    const startDelay = needsCancelDelay ? 130 : 65;
+                    const startTimer = setTimeout(() => {
+                        if (mySession !== speechSessionCounter || finished) return;
+                        try {
+                            const voices = window.speechSynthesis.getVoices();
+                            const chosenVoice = findCalmEducationalVoice(voices, preferMaleTeacher);
+
+                            const utterance = new SpeechSynthesisUtterance(text);
+                            window.activeUtteranceRef = utterance;
+                            if (chosenVoice) {
+                                utterance.voice = chosenVoice;
+                                utterance.lang = chosenVoice.lang || 'en-US';
+                            } else {
+                                utterance.lang = 'en-US';
+                            }
+                            utterance.rate = rate;
+                            utterance.pitch = pitch;
+                            utterance.volume = 1.0;
+
+                            utterance.onend = finishOnce;
+                            utterance.onerror = (err) => {
+                                if (err && (err.error === 'canceled' || err.error === 'interrupted')) return;
+                                finishOnce();
+                            };
+
+                            window.speechSynthesis.speak(utterance);
+                        } catch (e) {
+                            finishOnce();
+                        }
+                    }, startDelay);
+                    activeTimeouts.push(startTimer);
+                } catch (err) {
+                    resolve();
+                }
+            });
+        }
+
+        async function playSpeechSequence(list) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < list.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const item = list[i];
+                    if (item.taskKey) markTaskCompleted(item.taskKey);
+                    await speakText(item.text, null, true, item.cardId, {
+                        secondCardId: item.secondCardId || null
+                    });
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < list.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        window.addEventListener('resize', drawChantLines);
+        window.onload = function () {
+            buildMatchBoard();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.getVoices();
+                    window.speechSynthesis.onvoiceschanged = () => {
+                        window.speechSynthesis.getVoices();
+                    };
+                } catch (e) {}
+            }
+            setTimeout(drawChantLines, 120);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(() => {
+                    setTimeout(drawChantLines, 60);
+                });
+            }
+        };
+    </script>
+</body>
+</html>
